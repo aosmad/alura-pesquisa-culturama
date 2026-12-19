@@ -59,7 +59,7 @@ legend{
 label{
     display: inline-block;
     margin-bottom: 5px;
-}
+} 
 p{
     margin-bottom: 15px;
 }
@@ -85,6 +85,13 @@ input[type="text"]:invalid, input[type="number"]:invalid{
 }
 input[type="text"]:valid, input[type="number"]:valid{
     border-color: green;
+}
+input[type="tel"], input[type="file"]{
+    margin-bottom: 0;
+}
+small{
+    display: inline-block;
+    margin-bottom: 20px;
 }
 button{
     width: 100px;
